@@ -1,0 +1,99 @@
+
+h1 { font-family: "MedievalSharp", cursive;
+font-size: 48px;
+color: maroon;
+margin-bottom: 0.1em;
+}
+
+h2 {font-family: "MedievalSharp", cursive;
+	font-size: 20px;
+	font-weight: 900;
+	margin-bottom: 0.1em; 
+	color:black; 
+    border: 3px solid #d3a625; 
+    border-radius: 12px / 8px;
+  
+    position: relative;
+   box-shadow: 0 0 10px rgba(116, 0, 1, 0.5);
+   text-shadow: 1px 1px 3px #d3a625;
+}
+
+h3 {font-family: "MedievalSharp", cursive;
+	font-size: 20px;
+	font-weight: bold;;
+	margin-bottom: 0.1em; 
+	color:black; 
+}
+
+dt { color:whitesmoke; }
+
+.newitem strong {color: orange}
+
+body {
+  background-color: #fdfaf3; 
+  background-image: url("images/parchment.jpg");
+  background-repeat: no-repeat;    
+  background-size: cover;         
+  background-position: center;     
+  background-attachment: fixed;
+  color: black; 
+  line-height: 1.6;
+  padding: 2em;
+}
+
+
+img {
+  border: 4px solid #d3a625;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(116, 0, 1, 0.7);
+  max-width: 250px;
+  margin: 1em auto;
+}
+
+p {
+  font-family: "Yusei Magic", sans-serif;
+  font-size: 16px;
+  color: #2c1b0e;
+  line-height: 1.6;
+}
+
+p:first-child,
+p:first-of-type,
+p > a:first-child {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: "Yusei Magic", sans-serif;
+}
+
+	   ul {
+  list-style: none;
+  padding-left: 1.8em; 
+}
+
+ul li {
+  position: relative;
+  margin-bottom: 0.6em;
+  font-family:"Yusei Magic", sans-serif;
+}
+
+ul li:before {
+  content: "";
+  background-image: url("images/wizard-hat.png"); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-color: transparent;
+  width: 20px;   
+  height: 20px;
+  position: absolute;
+  left: -1.8em; 
+  top: 0.1em;    
+}
+
+a:link, a:visited { color:black;
+					font-size: 16px; }
+
+a:hover {color: maroon;
+		text-decoration: none;
+		font-size: 16px 
+	}
+
